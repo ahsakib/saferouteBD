@@ -24,7 +24,7 @@ export function CTASection({ language }: CTASectionProps) {
 
         <div className="flex flex-col sm:flex-row gap-3 md:gap-4 justify-center mb-6 md:mb-8">
           <Link href="/map" className="w-full sm:w-auto">
-            <Button className="bg-primary hover:bg-primary/90 text-primary-foreground px-6 md:px-8 py-5 md:py-6 text-base md:text-lg rounded-xl shadow-lg hover:shadow-xl transition-all flex items-center justify-center gap-2 w-full">
+            <Button className="cursor-pointer bg-primary hover:bg-primary/90 text-primary-foreground px-6 md:px-8 py-5 md:py-6 text-base md:text-lg rounded-xl shadow-lg hover:shadow-xl transition-all flex items-center justify-center gap-2 w-full">
               {t.hero.cta}
               <ArrowRight className="w-4 md:w-5 h-4 md:h-5" />
             </Button>

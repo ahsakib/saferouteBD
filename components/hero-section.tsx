@@ -32,7 +32,7 @@ export function HeroSection({ language }: HeroSectionProps) {
 
             <div className="flex flex-col sm:flex-row gap-3 md:gap-4 pt-2 md:pt-4">
               <Link href="/map" className="w-full sm:w-auto">
-                <Button className="bg-primary hover:bg-primary/90 text-primary-foreground px-6 md:px-8 py-5 md:py-6 text-base md:text-lg rounded-xl shadow-lg hover:shadow-xl transition-all w-full">
+                <Button className=" cursor-pointer bg-primary hover:bg-primary/90 text-primary-foreground px-6 md:px-8 py-5 md:py-6 text-base md:text-lg rounded-xl shadow-lg hover:shadow-xl transition-all w-full">
                   {t.hero.cta}
                 </Button>
               </Link>

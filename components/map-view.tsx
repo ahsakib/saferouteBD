@@ -171,15 +171,40 @@ export function MapView({ activeHazard }: MapViewProps) {
   return (
     <>
       {/* Floating Add button */}
-      <button
-        onClick={() => {
-          setEditTarget(null)
-          setShowForm(true)
-        }}
-        className="fixed top-24 cursor-pointer right-8 z-[1100] bg-primary hover:bg-primary/90 text-primary-foreground px-5 py-3 rounded-full shadow-lg font-semibold transition-all flex items-center gap-2"
-      >
-        <span>+</span> Add Hazard
-      </button>
+      {/* Floating Add button (responsive FAB) */}
+<button
+  type="button"
+  aria-label="Add hazard"
+  onClick={() => {
+    setEditTarget(null)
+    setShowForm(true)
+  }}
+  className={[
+    // position
+    "fixed z-[1100]",
+    // mobile: bottom-right (thumb zone) with safe-area
+    "right-4",
+    "bottom-[calc(1rem+env(safe-area-inset-bottom))]",
+    // sm+: a bit higher
+    "sm:bottom-6",
+    // md+: move to top-right like desktop UI
+    "md:bottom-auto md:top-24 md:right-8",
+
+    // sizing: mobile = circular fab; md+ = pill with label
+    "h-12 w-12 p-0 md:h-auto md:w-auto md:px-5 md:py-3",
+
+    // styling
+    "bg-primary text-primary-foreground rounded-full md:rounded-full",
+    "shadow-lg hover:bg-primary/90 transition-all",
+    "cursor-pointer flex items-center justify-center gap-2",
+  ].join(" ")}
+>
+  {/* plus icon / glyph */}
+  <span className="text-xl leading-none">+</span>
+  {/* label hidden on mobile, shown on md+ */}
+  <span className="hidden md:inline font-semibold">Add Hazard</span>
+</button>
+
 
       <div
         id="map"
