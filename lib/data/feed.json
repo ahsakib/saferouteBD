@@ -1,0 +1,64 @@
+{
+  "feed": [
+    {
+      "id": "feed-001",
+      "type": "hazard-report",
+      "userId": "user-101",
+      "userName": "Rahim K.",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=1",
+      "timestamp": "2025-01-08T16:45:00Z",
+      "content": "New pothole appeared near Gulshan intersection, be careful!",
+      "hazardId": "hzd-001",
+      "likes": 12,
+      "verified": true
+    },
+    {
+      "id": "feed-002",
+      "type": "route-recommendation",
+      "userId": "user-102",
+      "userName": "Fatima S.",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=2",
+      "timestamp": "2025-01-08T15:20:00Z",
+      "content": "Banani route is smooth today, good alternative to Motijheel!",
+      "routeId": "route-002",
+      "likes": 8,
+      "verified": false
+    },
+    {
+      "id": "feed-003",
+      "type": "safety-update",
+      "userId": "system",
+      "userName": "SafeRouteBD System",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=system",
+      "timestamp": "2025-01-08T14:00:00Z",
+      "content": "Road construction on Banani has been completed ahead of schedule.",
+      "hazardId": "hzd-003",
+      "likes": 24,
+      "verified": true
+    },
+    {
+      "id": "feed-004",
+      "type": "hazard-report",
+      "userId": "user-103",
+      "userName": "Ahmed M.",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=3",
+      "timestamp": "2025-01-08T12:30:00Z",
+      "content": "Shantinagar area is experiencing heavy waterlogging after rain.",
+      "hazardId": "hzd-005",
+      "likes": 18,
+      "verified": true
+    },
+    {
+      "id": "feed-005",
+      "type": "route-recommendation",
+      "userId": "user-104",
+      "userName": "Nadia H.",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=4",
+      "timestamp": "2025-01-08T10:15:00Z",
+      "content": "Kawran Bazar alternate route is much safer these days!",
+      "routeId": "route-003",
+      "likes": 5,
+      "verified": false
+    }
+  ]
+}

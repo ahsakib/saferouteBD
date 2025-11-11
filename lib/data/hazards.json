@@ -1,0 +1,64 @@
+{
+  "hazards": [
+    {
+      "id": "hzd-001",
+      "type": "pothole",
+      "severity": "high",
+      "lat": 23.8103,
+      "lng": 90.4125,
+      "location": "Gulshan Avenue",
+      "description": "Large pothole near intersection",
+      "reports": 24,
+      "verified": true,
+      "lastUpdated": "2025-01-08T14:30:00Z"
+    },
+    {
+      "id": "hzd-002",
+      "type": "traffic-congestion",
+      "severity": "medium",
+      "lat": 23.7966,
+      "lng": 90.387,
+      "location": "Motijheel",
+      "description": "Heavy traffic during peak hours",
+      "reports": 18,
+      "verified": true,
+      "lastUpdated": "2025-01-08T16:15:00Z"
+    },
+    {
+      "id": "hzd-003",
+      "type": "construction",
+      "severity": "medium",
+      "lat": 23.8282,
+      "lng": 90.423,
+      "location": "Banani",
+      "description": "Road construction work ongoing",
+      "reports": 12,
+      "verified": true,
+      "lastUpdated": "2025-01-08T10:00:00Z"
+    },
+    {
+      "id": "hzd-004",
+      "type": "accident-prone",
+      "severity": "high",
+      "lat": 23.7845,
+      "lng": 90.3755,
+      "location": "Kawran Bazar",
+      "description": "Frequent accident location",
+      "reports": 31,
+      "verified": true,
+      "lastUpdated": "2025-01-08T15:45:00Z"
+    },
+    {
+      "id": "hzd-005",
+      "type": "flooding",
+      "severity": "high",
+      "lat": 23.7932,
+      "lng": 90.4056,
+      "location": "Shantinagar",
+      "description": "Prone to waterlogging",
+      "reports": 42,
+      "verified": true,
+      "lastUpdated": "2025-01-08T12:20:00Z"
+    }
+  ]
+}

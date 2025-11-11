@@ -1,0 +1,52 @@
+{
+  "routes": [
+    {
+      "id": "route-001",
+      "name": "Gulshan to Motijheel Express",
+      "fromLocation": "Gulshan",
+      "toLocation": "Motijheel",
+      "distance": 8.5,
+      "estimatedTime": 25,
+      "safetyScore": 8.2,
+      "coordinates": [[23.8103, 90.4125], [23.805, 90.41], [23.7966, 90.387]],
+      "hazardsOnRoute": ["hzd-001", "hzd-002"],
+      "difficulty": "moderate"
+    },
+    {
+      "id": "route-002",
+      "name": "Banani Safe Route",
+      "fromLocation": "Banani",
+      "toLocation": "Dhanmondi",
+      "distance": 5.2,
+      "estimatedTime": 18,
+      "safetyScore": 9.1,
+      "coordinates": [[23.8282, 90.423], [23.82, 90.415], [23.752, 90.365]],
+      "hazardsOnRoute": ["hzd-003"],
+      "difficulty": "easy"
+    },
+    {
+      "id": "route-003",
+      "name": "Kawran Bazar Alternate",
+      "fromLocation": "Kawran Bazar",
+      "toLocation": "Shahbag",
+      "distance": 6.8,
+      "estimatedTime": 22,
+      "safetyScore": 7.5,
+      "coordinates": [[23.7845, 90.3755], [23.789, 90.38], [23.795, 90.392]],
+      "hazardsOnRoute": ["hzd-004"],
+      "difficulty": "moderate"
+    },
+    {
+      "id": "route-004",
+      "name": "Shantinagar Protected Route",
+      "fromLocation": "Shantinagar",
+      "toLocation": "Gulshan",
+      "distance": 7.3,
+      "estimatedTime": 28,
+      "safetyScore": 6.8,
+      "coordinates": [[23.7932, 90.4056], [23.802, 90.409], [23.8103, 90.4125]],
+      "hazardsOnRoute": ["hzd-005"],
+      "difficulty": "hard"
+    }
+  ]
+}
